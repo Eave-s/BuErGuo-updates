@@ -1,19 +1,19 @@
 # BuErGuo 更新仓库
 
-此仓库只用于分发“不贰过”（Android 学习 / 错题复习应用）的**正式版更新制品**，不包含应用源码、数据库、测试材料、日志或签名凭据。
+这里提供 Android 应用「不贰过」的正式安装包和更新说明。
 
 ## 当前版本
 
-- 版本：**1.18.1**
-- versionCode：**67**
-- 包名：`com.buerguo.study`
-- APK：`releases/BuErGuo-1.18.1-release.apk`
-- SHA-256：`b6b9679f8646e5f13d99ae6fb1b4e935accb751ddcd79e283d6f556dea335356`
-- 签名证书 SHA-256：`686575a772aeb2f9dbc51b2e2e4c132939baf641cae6c12e73a1c1402c13a083`
-- 数据结构：**v19**（与 1.18.0 相同，可直接覆盖安装）
+**不贰过 1.18.2**（versionCode 68）适用于 arm64-v8a 设备。数据库仍为 v19，可从 1.18.1 直接覆盖安装。
 
-本版更新内容（同步修复：同名的错题库与试卷库不再被并成一个；刷题本同样适用）
-见根目录 `version.json` 的 `changelog`，或在仓库右侧 **Releases** 页查看。
+[下载安装包](https://github.com/Eave-s/BuErGuo-updates/releases/download/v1.18.2/BuErGuo-1.18.2-release.apk) · [更新说明](https://github.com/Eave-s/BuErGuo-updates/releases/tag/v1.18.2)
+
+- 包名 `com.buerguo.study`
+- APK 文件 `releases/BuErGuo-1.18.2-release.apk`
+- APK SHA-256 `056b6648e3c2b049448c3ffa58110c346025169ad732eb193b2fc2f6cb949b50`
+- 签名证书 SHA-256 `686575a772aeb2f9dbc51b2e2e4c132939baf641cae6c12e73a1c1402c13a083`
+
+这次更新改进了试卷自动保存。快速切题时应用会立即保存刚输入的答案。交卷时如果没能创建批改任务，应用会保留答案并提示重试。
 
 ## 应用内更新怎么工作
 
@@ -34,7 +34,8 @@
 
 | 版本 | versionCode | APK | 备注 |
 | --- | --- | --- | --- |
-| 1.18.1 | 67 | `releases/BuErGuo-1.18.1-release.apk` | **当前版本**：同步修复——同名的错题库与试卷库不再被并成一个（判库身份收紧为「名字 + 类型」），刷题本同样适用；已被并掉的数据不自动拆回（DB v19） |
+| 1.18.2 | 68 | `releases/BuErGuo-1.18.2-release.apk` | **当前版本** · 优化试卷自动保存和续考，交卷失败后可重试（DB v19） |
+| 1.18.1 | 67 | `releases/BuErGuo-1.18.1-release.apk` | 同步修复——同名的错题库与试卷库不再被并成一个（判库身份收紧为「名字 + 类型」），刷题本同样适用；已被并掉的数据不自动拆回（DB v19） |
 | 1.18.0 | 66 | `releases/BuErGuo-1.18.0-release.apk` | 修复独立公式后的小题号整行丢字（`$$…$$` 隔空行的 `(1) 证明:` 被公式编号规则吞掉；DB v19） |
 | 1.17.0 | 65 | `releases/BuErGuo-1.17.0-release.apk` | AI 供应商逐模型测速（结果显示在模型行与通用/视觉 AI 模型下拉，临时信息不存储）+ 余额查询自动探测 DeepSeek 官方与 one-api/new-api 系中转站（DB v19） |
 | 1.16.0 | 64 | `releases/BuErGuo-1.16.0-release.apk` | 待录入页可手动改每题分值/得分 + 答题界面留白压缩 + 待录入底部统计行删除、放弃收进 ⋮ 菜单 + 刷题本 ⋮ 移位 + 上下页栏下空白修复（DB v19） |
